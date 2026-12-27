@@ -1,2 +1,4 @@
 vungle.com, 6b318d422945c003885a9409, DIRECT, c107d686becd2d77
 liftoff.ai, 6b318d422945c003885a9409, DIRECT, c107d686becd2d77
+yandex.com, 339233527, DIRECT
+yango-ads.com, 339233527, DIRECT
